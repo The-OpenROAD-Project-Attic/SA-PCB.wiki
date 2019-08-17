@@ -31,3 +31,9 @@
       int orientation; //current orientation
       PIN **pin; // pin pointer's array. Save the PIN* pointer from pinInstance
       vector < int > Netlist; // netlist - vector of pin ids
+
+### [NETS](https://github.com/choltz95/c-pcb-annealer/blob/master/src/Pin.hpp)
+- nets information
+
+### [TERMINAL](https://github.com/choltz95/c-pcb-annealer/blob/master/src/Pin.hpp)
+- terminal information
